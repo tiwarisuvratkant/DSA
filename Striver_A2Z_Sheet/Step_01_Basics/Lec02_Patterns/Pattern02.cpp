@@ -13,6 +13,6 @@ void pattern2(int n) {
 int main() {
     int n;
     cin >> n;
-    pattern1(n);
+    pattern2(n);
     return 0;
 }
